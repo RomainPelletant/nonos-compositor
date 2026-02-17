@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<protocol name="nonos_shell">
+  <interface name="nonos_shell" version="1">
+    <request name="ping"/>
+    <event name="pong"/>
+  </interface>
+</protocol>
